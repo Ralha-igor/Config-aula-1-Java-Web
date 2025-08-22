@@ -1,0 +1,17 @@
+#CRUD
+>>
+
+ 
+abre netbeans -> file -> java witch ant -> java aplication -> cancela.
+abre netbeans -> tools -> server -> add server -> apache tomcat or tomEE -> next -> seleciona pasta  domcat10 -> 
+
+usuario: root
+senha: root
+
+file -> newprojet -> java with ant -> javaWEB -> web aplication -> nome do arquivo (SGCMAQ3028224) -> NEXT -> NEXT ->
+ f6 para subir na web -> 
+ 
+-> abra o terminal -> acesse o repositorio onde essta salvo o projeto -> git init -> 
+linkar o .git: git remote add origin (nome do repositorio)-> touch config.txt -> add email e user -> git add . 
+-> git commit -m '..' -> git push origin master -> 
+
